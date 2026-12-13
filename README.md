@@ -24,6 +24,7 @@ I am a Systems Programming & Analysis student with hands-on experience in full-s
 ---
 
 ### 🚀 Featured Projects
+- **[ArteLibre (PWA)](https://ignacioleiva66-ai.github.io/artelibre/)** ([Repositorio](https://github.com/ignacioleiva66-ai/artelibre)) — Progressive Web App tipo MS Paint con hojas múltiples, recorte por contorno, creador de GIFs animados (con envío a WhatsApp), OCR local (`Tesseract.js`), eliminación de fondo e IA generativa (`HTML5 Canvas`, `JavaScript ESM`, `Service Worker`).
 - **[LicitaSeguro](https://ignacioleiva66-ai.github.io/licitasegura/)** — Accessible (WCAG 2.1 AA) Chilean public procurement portal integrated with the official Mercado Público API.
 - **[proviemplea_eva3](https://github.com/ignacioleiva66-ai/proviemplea_eva3)** — Municipal employability portal with blind-CV selection built in PHP, Laravel & Blade.
 - **[gestion-practicas-spring-boot](https://github.com/ignacioleiva66-ai/gestion-practicas-spring-boot)** — Internship management system built with Java & Spring Boot.
